@@ -1,4 +1,4 @@
-`host_info` is dedicated to reporting information about host, such as its OS version, role, domain and if the user is a local administrator on it.
+`host_info` is dedicated to reporting information about the host, such as its OS version, role, domain and if the user is a local administrator on it.
 
 ## Fields
 
