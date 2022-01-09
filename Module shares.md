@@ -9,9 +9,9 @@ The mindset of this tool is to avoid disrupting operations and polluting environ
 
 One may explore the idea of parsing ACEs through the Authz API queryable via MS-RAA, but may have to channel the Great Old Ones in order to master the dark arts.
 
-https://docs.microsoft.com/en-us/windows/win32/secauthz/checking-access-with-authz-api
-https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-raa/8d1b7d76-7add-4033-9478-b96132c5afec
-https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-srvs/753f7ac0-3bf3-4f9f-a479-2834aac7096e
+* https://docs.microsoft.com/en-us/windows/win32/secauthz/checking-access-with-authz-api
+* https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-raa/8d1b7d76-7add-4033-9478-b96132c5afec
+* https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-srvs/753f7ac0-3bf3-4f9f-a479-2834aac7096e
 
 ## RPC Methods Used
 ### MS-SRVS
