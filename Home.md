@@ -19,3 +19,8 @@ When hardened, some modules are left as only possible by a privileged user. Ther
 - [logged_on](Audit-logged_on)
 - [shares](Audit-shares)
 - [host_info](Audit-host_info)
+
+## Analysis
+While it currently only supports the module `users`, this feature aims to provide scripts executable by the user after collecting results, in order to answer specific questions.
+
+- [users](Analysis-users)
